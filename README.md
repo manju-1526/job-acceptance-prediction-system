@@ -1,194 +1,84 @@
-🎯 Job Acceptance Prediction System
+# 🎯 Job Acceptance Prediction System
 
-An interactive Job Acceptance Prediction System developed using Python, Machine Learning, Streamlit, and Data Visualization techniques.
+An HR Analytics and Machine Learning project developed using Python, MySQL, and Streamlit to analyze candidate performance and predict placement outcomes.
 
-This project analyzes candidate placement data, compares Machine Learning models, and presents useful insights through interactive dashboards.
+## 📌 Project Overview
 
-📌 Project Overview
+This project focuses on identifying key factors influencing placement success through data cleaning, exploratory data analysis, feature engineering, and machine learning. Placement status is used as a proxy for job acceptance.
 
-The Job Acceptance Prediction System is designed to analyze candidate information and understand the factors influencing job placement outcomes.
+## 🛠️ Technologies Used
 
-The project includes:
+- **Programming:** Python
+- **Data Analysis:** Pandas, NumPy
+- **Visualization:** Matplotlib, Seaborn, Plotly
+- **Machine Learning:** Scikit-learn, Imbalanced-learn
+- **Database:** MySQL, SQLAlchemy
+- **Dashboard:** Streamlit
+- **Development Platform:** Google Colab
 
-Data Cleaning and Preprocessing
+## 📊 Dataset Overview
 
-Exploratory Data Analysis (EDA)
+| Description | Value |
+|---|---:|
+| Total Candidates | 50,124 |
+| Placed Candidates | 15,174 |
+| Not Placed Candidates | 34,950 |
+| Placement Rate | 30.27% |
 
-Machine Learning Model Training
+## 🔄 Project Workflow
 
-Model Performance Comparison
+- Data Collection and Understanding
+- Data Cleaning and Preprocessing
+- Exploratory Data Analysis (EDA)
+- Feature Engineering
+- MySQL Data Storage
+- Machine Learning Modeling
+- Model Evaluation and Comparison
+- Streamlit Dashboard Development
 
-Interactive Streamlit Dashboards
+## 🤖 Machine Learning Models
 
-PowerPoint Data Visualization Dashboard
+- Logistic Regression
+- Decision Tree Classifier
+- Random Forest Classifier
 
-The main objective is to understand placement patterns and evaluate Machine Learning models for predicting placement outcomes.
+Class imbalance was handled using class weights and Random Under Sampling.
 
-📊 Dataset Information
+Models were evaluated using Accuracy, Precision, Recall, F1-score, and Confusion Matrix.
 
-The dataset contains information about 50,124 candidates.
+Random Forest was selected as the final model based on its recall and F1-score performance.
 
-Description
+## 📈 Analyst Tasks
 
-Value
+- Academic Scores vs Placement Outcome
+- Skills Match vs Interview Performance
+- Certification Impact on Job Acceptance
+- Acceptance Rate by Company Tier
+- Experience vs Placement Success
+- Interview Score vs Placement Probability
+- Employability Test Score Analysis
 
-Total Candidates
+## 📊 Streamlit Dashboards
 
-50,124
+### Machine Learning Model Comparison Dashboard
 
-Placed Candidates
+Displays model performance metrics and comparison charts for the three classification models.
 
-15,174
+### HR Analytics Dashboard
 
-Placement Rate
+Provides interactive visualizations and key performance indicators related to candidate placement, interview performance, skills match, work experience, and candidate risk distribution.
 
-30.27%
+## 📄 Dashboard Report
 
-The dataset was cleaned and prepared using Python and Pandas before performing analysis and Machine Learning.
+[View Job Placement Analysis Dashboard (PDF)](Job_Placement_Analysis_Dashboard.pdf)
 
-🛠️ Technologies Used
+## 💡 Key Insights
 
-Programming Language: Python
+- Candidates with greater work experience have higher placement rates.
+- Higher interview scores are associated with better placement outcomes.
+- Technical scores and skills match are important predictive features.
+- Skill development and practical experience may improve placement opportunities.
 
-Data Manipulation: Pandas, NumPy
+## 🎯 Conclusion
 
-Data Visualization: Matplotlib, Seaborn, Plotly
-
-Machine Learning: Scikit-learn
-
-Dashboard Development: Streamlit
-
-Development Environment: Google Colab
-
-Version Control: GitHub
-
-Dashboard Presentation: Microsoft PowerPoint
-
-🤖 Machine Learning Models
-
-Three Machine Learning classification algorithms were implemented and evaluated.
-
-Machine Learning Model
-
-Accuracy
-
-Logistic Regression
-
-87.02%
-
-Decision Tree
-
-80.33%
-
-Random Forest
-
-88.74%
-
-Random Forest achieved the highest accuracy of 88.74% among the three models.
-
-📈 Dashboard Features
-
-1. Machine Learning Streamlit Dashboard
-
-The Machine Learning dashboard displays:
-
-Logistic Regression accuracy
-
-Decision Tree accuracy
-
-Random Forest accuracy
-
-Machine Learning model comparison table
-
-Model accuracy comparison bar chart
-
-2. Final Streamlit Dashboard
-
-The final dashboard provides:
-
-Job placement data analysis
-
-Key performance indicators (KPIs)
-
-Six data visualization charts
-
-Visual insights into candidate placement patterns
-
-3. PowerPoint Dashboard
-
-A one-page dashboard created using PowerPoint, including:
-
-Three KPI cards
-
-Six data visualization charts
-
-Job placement summary and insights
-
-📁 Project Structure
-
-job-acceptance-prediction-system/
-│
-├── project_3.ipynb
-├── app.py
-├── kpi_dashboard.py
-├── cleaned_placement_data.csv
-├── ml_results.csv
-├── requirements.txt
-├── Job_Placement_Analysis_Dashboard.pdf
-└── README.md
-
-🚀 Live Dashboards
-
-The interactive dashboards are deployed using Streamlit Community Cloud.
-
-🎯 Machine Learning Dashboard
-
-This dashboard compares the performance of three Machine Learning classification models.
-
-👉 Open [https://job-acceptance-ml-dashboard.streamlit.app/](https://job-acceptance-ml-dashboard.streamlit.app/)
-
-📊 Final Streamlit Dashboard
-
-This dashboard presents job placement analysis using key performance indicators (KPIs) and six visualization charts.
-
-👉 Open [https://job-acceptance-kpi-dashboard.streamlit.app/](https://job-acceptance-kpi-dashboard.streamlit.app/)
-
-📑 PowerPoint Dashboard PDF
-
-The PowerPoint dashboard provides a visual summary of the job placement analysis.
-
-👉 View Job_Placement_Analysis_Dashboard.pdf
-
-🎯 Project Goal
-
-The main goal of this project is to analyze job placement data, identify useful patterns, compare Machine Learning models, and present the results through interactive dashboards.
-
-💡 Key Learning Outcomes
-
-Through this project, I gained practical experience in:
-
-Cleaning and preprocessing real-world datasets
-
-Performing exploratory data analysis
-
-Training and evaluating Machine Learning models
-
-Comparing classification model accuracy
-
-Creating interactive dashboards using Streamlit
-
-Deploying applications using Streamlit Community Cloud
-
-Managing project files using GitHub
-
-📝 Conclusion
-
-This project demonstrates how Data Science and Machine Learning can be used to analyze candidate placement data and support data-driven decision-making.
-
-The Random Forest model achieved the highest accuracy among the evaluated algorithms, and the interactive dashboards provide a clear visualization of the analysis results.
-
-👩‍💻 Author
-
-Manju K
-
-Data Science Project – Job Acceptance Prediction System
+This project demonstrates how data analytics and machine learning can support recruitment decisions, identify key placement factors, and provide meaningful insights for HR teams.
