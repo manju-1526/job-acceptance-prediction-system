@@ -1,4 +1,4 @@
-Model,Accuracy
-Logistic Regression,0.8702244389027431
-Decision Tree,0.803291770573566
-Random Forest,0.8873815461346634
+Model,Accuracy,Precision,Recall,F1-score
+Logistic Regression,0.8549,0.7121,0.8738,0.7847
+Decision Tree,0.7423,0.5443,0.914,0.6823
+Random Forest,0.8666,0.7226,0.9081,0.8048
