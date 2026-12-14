@@ -1,4 +1,7 @@
 import streamlit as st
+import pandas as pd
+
+df_chart = pd.read_csv("/content/cleaned_placement_data.csv")
 
 st.set_page_config(
     page_title="Job Placement Dashboard",
@@ -12,35 +15,36 @@ st.subheader("📊 Key Performance Indicators (KPIs)")
 col1, col2, col3, col4 = st.columns(4)
 
 with col1:
-    st.metric("Total Candidates", "50,124")
+    st.metric("Total Candidates", f"{len(df_chart):,}")
 
 with col2:
-    st.metric("Placement Rate", "30.27%")
+    placement_rate = df_chart["status"].mean() * 100
+    st.metric("Placement Rate", f"{placement_rate:.2f}%")
 
 with col3:
-    st.metric("Job Acceptance Rate (Proxy)", "30.27%")
+    st.metric("Job Acceptance Rate (Proxy)", f"{placement_rate:.2f}%")
 
 with col4:
-    st.metric("Average Interview Score", "66.04")
+    avg_interview = df_chart["interview_score_proxy"].mean()
+    st.metric("Average Interview Score", f"{avg_interview:.2f}")
 
 # Second Row - 3 KPIs
 col5, col6, col7 = st.columns(3)
 
 with col5:
-    st.metric("Average Skills Match", "73.94%")
+    avg_skills = df_chart["skills_match_percentage"].mean()
+    st.metric("Average Skills Match", f"{avg_skills:.2f}%")
 
 with col6:
     st.metric("Offer Dropout Rate", "N/A")
     st.caption("Offer dropout data not available")
 
 with col7:
-    st.metric("High-Risk Candidate Percentage", "12.42%")
+    high_risk = (df_chart["skills_match_percentage"] < 60).mean() * 100
+    st.metric("High-Risk Candidate Percentage", f"{high_risk:.2f}%")
     st.caption("Skills match below 60%")
 
 # Placement Status Chart
-import pandas as pd
-
-df_chart = pd.read_csv("cleaned_placement_data.csv")
 
 st.subheader("📊 Placement Status Distribution")
 
@@ -65,7 +69,6 @@ tier_placement = (
 st.bar_chart(tier_placement)
 
 # Skills Match vs Placement
-
 st.subheader("📈 Skills Match vs Placement")
 
 skills_placement = (
@@ -74,10 +77,10 @@ skills_placement = (
 )
 
 skills_placement = skills_placement.reindex(
-    ["Moderate", "High", "Very High"]
-)
+    ["Low", "Medium", "High"]
+).dropna()
 
-st.line_chart(skills_placement)
+st.bar_chart(skills_placement.dropna())
 
 # Interview Score vs Placement Rate
 
